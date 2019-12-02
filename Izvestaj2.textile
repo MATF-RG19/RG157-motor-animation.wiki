@@ -1,3 +1,7 @@
 Napravljena funckija init (osvetljenje);
 Promenjen READEME i Makefile fajlovi; 
 Dodat folder za slike ekrana;
+
+
+Dalji plan: 
+Iscrtavanje bloka motora.
